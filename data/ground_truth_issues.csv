@@ -1,0 +1,31 @@
+unique_key,issue_type,severity,reasoning
+70079114,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70081046,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70075274,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70081624,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70076031,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70075028,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70073879,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70077350,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70078568,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70077064,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70079859,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70081613,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70072880,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70076470,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70074145,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70081428,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70078397,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70078660,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70077244,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70078479,missing_location,medium,borough=Unspecified with both city and zip blank -- no usable location data for this record
+70074123,systematic_missing_descriptor,low,"complaint_type 'Bike/Roller/Skate' is missing descriptor in 100% of its occurrences in this sample -- looks like a form-design gap, not a data entry error"
+70080576,systematic_missing_descriptor,low,"complaint_type 'Encampment' is missing descriptor in 100% of its occurrences in this sample -- looks like a form-design gap, not a data entry error"
+70082025,systematic_missing_descriptor,low,"complaint_type 'Illegal Fireworks' is missing descriptor in 100% of its occurrences in this sample -- looks like a form-design gap, not a data entry error"
+70074565,systematic_missing_descriptor,low,"complaint_type 'Illegal Fireworks' is missing descriptor in 100% of its occurrences in this sample -- looks like a form-design gap, not a data entry error"
+70074566,systematic_missing_descriptor,low,"complaint_type 'Illegal Fireworks' is missing descriptor in 100% of its occurrences in this sample -- looks like a form-design gap, not a data entry error"
+70079650,systematic_missing_descriptor,low,"complaint_type 'Illegal Fireworks' is missing descriptor in 100% of its occurrences in this sample -- looks like a form-design gap, not a data entry error"
+70079400,systematic_missing_descriptor,low,"complaint_type 'Illegal Fireworks' is missing descriptor in 100% of its occurrences in this sample -- looks like a form-design gap, not a data entry error"
+70074604,systematic_missing_descriptor,low,"complaint_type 'Illegal Fireworks' is missing descriptor in 100% of its occurrences in this sample -- looks like a form-design gap, not a data entry error"
+70080346,systematic_missing_descriptor,low,"complaint_type 'Illegal Fireworks' is missing descriptor in 100% of its occurrences in this sample -- looks like a form-design gap, not a data entry error"
+70080113,system_confirmed_duplicate,high,agency's own resolution text explicitly states this is a duplicate of a prior complaint

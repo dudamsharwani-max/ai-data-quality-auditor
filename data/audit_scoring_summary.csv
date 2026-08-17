@@ -1,0 +1,2 @@
+total_records,ground_truth_issues,ai_flagged,true_positives,false_positives,false_negatives,precision,recall,f1
+600,30,33,30,3,0,0.9091,1.0,0.9524

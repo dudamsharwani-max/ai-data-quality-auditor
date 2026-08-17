@@ -1,0 +1,35 @@
+unique_key,issue_type,confidence,reasoning
+70079114,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70081046,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70075274,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70081624,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70076031,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70075028,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70073879,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70077350,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70078568,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70077064,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70079859,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70081613,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70072880,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70076470,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70074145,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70081428,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70078397,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70078660,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70077244,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70078479,missing_location,92,borough is Unspecified and both city and zip are blank so there is no usable location information for this record.
+70080113,system_confirmed_duplicate,95,resolution_description explicitly states DOT determined this complaint is a duplicate of a previously filed complaint.
+70074123,systematic_missing_descriptor,35,descriptor is the literal placeholder value N/A and this is the only Bike/Roller/Skate record in the sample so it is unclear if this complaint type ever carries a real descriptor.
+70080576,systematic_missing_descriptor,35,descriptor is the literal placeholder value N/A and this is the only Encampment record in the sample so it is unclear if this complaint type ever carries a real descriptor.
+70082025,systematic_missing_descriptor,40,"descriptor is the literal placeholder value N/A for every one of the 7 Illegal Fireworks records in the sample, suggesting this complaint type simply has no descriptor field rather than an isolated data gap."
+70074565,systematic_missing_descriptor,40,"descriptor is the literal placeholder value N/A for every one of the 7 Illegal Fireworks records in the sample, suggesting this complaint type simply has no descriptor field rather than an isolated data gap."
+70074566,systematic_missing_descriptor,40,"descriptor is the literal placeholder value N/A for every one of the 7 Illegal Fireworks records in the sample, suggesting this complaint type simply has no descriptor field rather than an isolated data gap."
+70079650,systematic_missing_descriptor,40,"descriptor is the literal placeholder value N/A for every one of the 7 Illegal Fireworks records in the sample, suggesting this complaint type simply has no descriptor field rather than an isolated data gap."
+70079400,systematic_missing_descriptor,40,"descriptor is the literal placeholder value N/A for every one of the 7 Illegal Fireworks records in the sample, suggesting this complaint type simply has no descriptor field rather than an isolated data gap."
+70074604,systematic_missing_descriptor,40,"descriptor is the literal placeholder value N/A for every one of the 7 Illegal Fireworks records in the sample, suggesting this complaint type simply has no descriptor field rather than an isolated data gap."
+70080346,systematic_missing_descriptor,40,"descriptor is the literal placeholder value N/A for every one of the 7 Illegal Fireworks records in the sample, suggesting this complaint type simply has no descriptor field rather than an isolated data gap."
+70078872,inconsistent_city_granularity,68,"city is the generic borough name QUEENS for zip 11101, while the 4 other records sharing that same zip all use the specific neighborhood name LONG ISLAND CITY -- likely a data entry inconsistency rather than a true generic case."
+70072453,inconsistent_city_granularity,68,"city is the generic borough name QUEENS for zip 11369, while the 4 other records sharing that same zip all use the specific neighborhood name EAST ELMHURST -- likely a data entry inconsistency rather than a true generic case."
+70080113,inconsistent_city_granularity,68,"city is the generic borough name QUEENS for zip 11420, while the 7 other records sharing that same zip all use the specific neighborhood name SOUTH OZONE PARK -- likely a data entry inconsistency rather than a true generic case."
+70073058,partial_missing_location,55,borough is known (QUEENS) but both incident_zip and city are blank -- the only such record among 580 non-Unspecified-borough rows -- leaving only a bare street name (148 RD) with no way to geocode it precisely.
